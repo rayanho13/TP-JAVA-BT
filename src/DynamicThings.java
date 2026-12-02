@@ -1,3 +1,5 @@
+import java.awt.Image; // bonne librairie
+
 public class DynamicThings extends AnimatedThings {
 
     // attributs propres à DynamicThings
@@ -17,4 +19,9 @@ public class DynamicThings extends AnimatedThings {
     public int getSpeedY() {
         return this.speedY;
     }
+
+    public DynamicThings(int x, int y, Image image) {
+    super(x, y, image);
+}
+
 }
